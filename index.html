@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek Kumar — Data Analyst Portfolio</title>
+  <meta name="description" content="Abhishek Kumar — IT graduate (B.Tech, 2025) specializing in SQL, Excel, Python, and Power BI. Analytics projects across loan risk, e-commerce, courier MIS, and retail." />
+  <meta property="og:title" content="Abhishek Kumar — Data Analyst Portfolio" />
+  <meta property="og:description" content="Data analyst in the making, turning messy courier, retail, lending and e-commerce data into clear decisions with SQL, Python and Power BI." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Hero / Sheet 01 -->
+  <header class="hero" id="top">
+    <div class="hero-terrain" aria-hidden="true">
+      <svg class="terrain-svg" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#A4572A" stroke-opacity="0.18" stroke-width="1">
+          <path d="M880 -40 C940 80, 1020 120, 1140 90 C1260 60, 1340 120, 1480 40" />
+          <path d="M780 -40 C860 110, 960 190, 1120 155 C1260 125, 1340 200, 1480 120" />
+          <path d="M670 -30 C760 140, 880 250, 1060 225 C1210 205, 1320 280, 1480 210" />
+          <path d="M560 -20 C670 180, 800 320, 1010 300 C1190 280, 1310 370, 1480 310" />
+          <path d="M460 10 C590 220, 740 390, 960 390 C1160 390, 1290 460, 1480 420" />
+          <path d="M350 70 C500 260, 690 470, 930 480 C1150 490, 1280 560, 1480 530" />
+          <path d="M260 140 C430 330, 650 560, 910 580 C1140 600, 1270 670, 1480 650" />
+          <path d="M190 240 C380 420, 620 650, 900 690 C1140 725, 1280 780, 1480 770" />
+          <path d="M130 360 C340 520, 580 740, 880 790" />
+        </g>
+        <g stroke="#17150F" stroke-opacity="0.09" stroke-width="1">
+          <polygon points="870,95 925,75 975,112 958,158 892,162 860,126" />
+          <polygon points="1095,62 1152,44 1190,82 1168,125 1110,118" />
+          <polygon points="1268,24 1304,12 1326,42 1298,74 1262,56" />
+          <polygon points="735,165 785,152 812,188 776,220 728,200" />
+          <polygon points="1185,195 1245,172 1302,215 1286,278 1212,286 1168,244" />
+          <polygon points="1365,12 1388,6 1396,24 1378,34" />
+        </g>
+        <g stroke="#A4572A" stroke-opacity="0.26" stroke-width="1">
+          <path d="M1280 -10 L1328 118 L1460 154" />
+          <path d="M1318 -10 L1356 96 L1460 128" />
+          <path d="M1238 -10 L1292 142 L1460 198" />
+          <path d="M1196 420 L1278 398 L1382 430 L1460 392" />
+          <path d="M1222 456 L1300 434 L1392 464 L1460 426" />
+        </g>
+      </svg>
+      <div class="terrain-fade"></div>
+    </div>
+
+    <!-- Coordinate Crosshair -->
+    <div class="crosshair-x" id="crosshairX" aria-hidden="true"></div>
+    <div class="crosshair-y" id="crosshairY" aria-hidden="true"></div>
+    <div class="coord-readout" id="coordReadout" aria-hidden="true">X 0010 &nbsp; Y 0010</div>
+
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="sheet-label">SHEET 01 &nbsp;/&nbsp; MEERUT, U.P.</p>
+        <h1 class="hero-name">Abhishek<br />Kumar</h1>
+
+        <p class="hero-ticker" aria-live="polite">
+          <span class="ticker-arrow">&gt;</span>
+          <span id="tickerText">Data Analyst</span>
+          <span class="ticker-cursor" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero-bio">
+          Data analyst in the making, turning messy courier, retail, lending and
+          e-commerce data into clear decisions with SQL, Python and Power BI.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-outline" id="heroAskBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            Ask my AI
+          </button>
+          <a class="hero-link" href="https://github.com/abhicodewizard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="hero-link" href="https://www.linkedin.com/in/abhishek-kumar-ba8264331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="hero-link" href="mailto:009abhi80@gmail.com">Email ↗</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <div class="crop-frame">
+          <span class="crop-mark crop-tl" aria-hidden="true"></span>
+          <span class="crop-mark crop-tr" aria-hidden="true"></span>
+          <span class="crop-mark crop-bl" aria-hidden="true"></span>
+          <span class="crop-mark crop-br" aria-hidden="true"></span>
+          <img
+            src="assets/abhishek-photo.jpg"
+            alt="Portrait of Abhishek Kumar"
+            class="hero-portrait"
+            width="420"
+            height="525"
+          />
+        </div>
+      </figure>
+    </div>
+  </header>
+
+  <main>
+    <!-- 02 / About -->
+    <section class="sheet-section" id="about">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <div class="sticky-rail">
+            <span class="section-index">02</span>
+            <h2 class="section-title">About</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <p class="about-lead">
+            IT graduate (B.Tech, 2025) with hands-on experience in SQL, Excel, Python
+            and Power BI from four analytics projects on courier, retail, lending and
+            e-commerce data. IT support intern at Trackon Couriers. Seeking an
+            entry-level Data Analyst or MIS Executive position.
+          </p>
+          <div class="about-meta">
+            <span>Meerut, U.P., India</span>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <a href="mailto:009abhi80@gmail.com">009abhi80@gmail.com</a>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <a href="tel:+919027747705">+91-9027747705</a>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <a href="https://abhicodewizard.github.io/abhishek-portfolio/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Experience -->
+    <section class="sheet-section" id="experience">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <div class="sticky-rail">
+            <span class="section-index">03</span>
+            <h2 class="section-title">Experience</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <article class="entry-row entry-first">
+            <div class="entry-meta">
+              <span class="mono-date">JUN 2024 — DEC 2024</span>
+              <span class="mono-tag">INTERNSHIP</span>
+            </div>
+            <h3 class="entry-title">Intern <span class="at-symbol">@</span> Trackon Couriers</h3>
+            <p class="entry-sub">Technologies Used: Troubleshooting, Excel</p>
+            <ul class="editorial-list">
+              <li>Assisted clients with hardware and software issues.</li>
+              <li>Provided technical assistance on-site and online, including computer hardware configuration, program installation and troubleshooting.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Skills -->
+    <section class="sheet-section" id="skills">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <div class="sticky-rail">
+            <span class="section-index">04</span>
+            <h2 class="section-title">Skills</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="skill-row entry-first">
+            <h3 class="skill-cat">Analysis &amp; Querying</h3>
+            <p class="skill-items">
+              SQL <span class="slash">/</span> Excel &amp; Google Sheets <span class="slash">/</span> Python (Pandas, NumPy) <span class="slash">/</span> Data Cleaning &amp; EDA <span class="slash">/</span> Statistics &amp; A/B Testing
+            </p>
+          </div>
+          <div class="skill-row">
+            <h3 class="skill-cat">Modeling &amp; Visualization</h3>
+            <p class="skill-items">
+              Data Modeling &amp; ETL (Power Query) <span class="slash">/</span> Power BI &amp; Tableau <span class="slash">/</span> DAX
+            </p>
+          </div>
+          <div class="skill-row">
+            <h3 class="skill-cat">Business &amp; Collaboration</h3>
+            <p class="skill-items">
+              KPI &amp; Business Analysis <span class="slash">/</span> Data Storytelling &amp; Communication <span class="slash">/</span> Git &amp; GitHub
+            </p>
+          </div>
+          <div class="skill-row">
+            <h3 class="skill-cat">AI Productivity Tools</h3>
+            <p class="skill-items">
+              ChatGPT <span class="slash">/</span> Gemini <span class="slash">/</span> Claude <span class="slash">/</span> Microsoft Copilot <span class="slash">/</span> Perplexity <span class="slash">/</span> NotebookLM <span class="slash">/</span> GitHub Copilot
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Projects -->
+    <section class="sheet-section" id="projects">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <div class="sticky-rail">
+            <span class="section-index">05</span>
+            <h2 class="section-title">Projects</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <!-- Project 01 -->
+          <article class="project-row entry-first">
+            <div class="project-num">01</div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3 class="project-title">
+                  <a href="https://github.com/abhicodewizard/loan-risk-analytics" target="_blank" rel="noopener noreferrer">
+                    Loan Portfolio &amp; Credit Risk Analytics
+                  </a>
+                </h3>
+                <a class="project-link-pill" href="https://github.com/abhicodewizard/loan-risk-analytics" target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+              <p class="project-desc">
+                Cleaned a simulated 30,000-application loan dataset in Pandas (mixed date formats, duplicate IDs, invalid credit scores), loaded it into a SQL star schema and wrote 22 risk queries covering JOINs, CTEs, window functions and vintage analysis. Built an Excel dashboard with live formulas and a Power BI data model; found default rates of 19.9% below a 600 credit score vs 2.2% above 800 while interest rates differ by only 4.2 points, and DSA-sourced loans at 8.1% NPA vs 5.5% for Branch.
+              </p>
+              <p class="project-tags">PYTHON (PANDAS) · SQL · EXCEL · POWER BI (DAX)</p>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-row">
+            <div class="project-num">02</div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3 class="project-title">
+                  <a href="https://github.com/abhicodewizard/olist-ecommerce-analysis" target="_blank" rel="noopener noreferrer">
+                    Olist E-Commerce &amp; Order Analytics
+                  </a>
+                </h3>
+                <a class="project-link-pill" href="https://github.com/abhicodewizard/olist-ecommerce-analysis" target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+              <p class="project-desc">
+                Analyzed 99,441 real Brazilian e-commerce orders across 9 linked tables using Pandas and SQLite; removed 261,831 duplicate geolocation rows and aggregated reviews and payments before joining so revenue was not double counted. Built a 3-page Power BI dashboard with DAX measures (revenue, AOV, late delivery %, repeat customers); found that 97% of customers bought only once and late orders averaged a 2.57 review score vs 4.29 for on-time orders.
+              </p>
+              <p class="project-tags">PYTHON (PANDAS) · SQL (SQLITE) · POWER BI (DAX)</p>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-row">
+            <div class="project-num">03</div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3 class="project-title">
+                  <a href="https://github.com/abhicodewizard/courier-delivery-mis-project" target="_blank" rel="noopener noreferrer">
+                    Courier Delivery Performance &amp; MIS Dashboard
+                  </a>
+                </h3>
+                <a class="project-link-pill" href="https://github.com/abhicodewizard/courier-delivery-mis-project" target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+              <p class="project-desc">
+                Cleaned and validated a simulated 8,080-row courier shipment dataset (duplicates, mixed date formats, inconsistent city and status labels) using Excel and Pandas; reconciled KPIs across Excel, Python and SQL. Designed a 3-table SQL database and wrote 23 queries (JOINs, CTEs, CASE WHEN, RANK/LAG/ROW_NUMBER) to measure SLA compliance, branch and lane performance, delay causes and returns. Built an Excel MIS dashboard; found Express on-time at 75.8% vs 85.6% for Economy, an Oct–Nov dip to about 75%, and COD return rates 2.5x prepaid.
+              </p>
+              <p class="project-tags">EXCEL · PYTHON (PANDAS) · SQL</p>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project-row">
+            <div class="project-num">04</div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3 class="project-title">
+                  <a href="https://github.com/abhicodewizard/retail-sales-customer-analytics" target="_blank" rel="noopener noreferrer">
+                    Retail Sales &amp; Customer Analytics
+                  </a>
+                </h3>
+                <a class="project-link-pill" href="https://github.com/abhicodewizard/retail-sales-customer-analytics" target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+              <p class="project-desc">
+                Cleaned and validated a simulated 5,060-row retail dataset using Excel and Pandas; reconciled sales, profit and order totals across Excel, Python and SQL. Designed a 3-table SQL database and wrote 22 queries (JOINs, GROUP BY/HAVING, CASE WHEN, subqueries, CTEs); segmented 890 customers into High/Regular/Low Value by spend. Built a Power BI dashboard with DAX measures (AOV, profit margin, YoY growth); found that discounts above 10% turn orders loss-making and that 20% of customers generate 45% of revenue.
+              </p>
+              <p class="project-tags">EXCEL · PYTHON (PANDAS) · SQL · POWER BI</p>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="project-row">
+            <div class="project-num">05</div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3 class="project-title">
+                  <a href="https://github.com/abhicodewizard/certificateless-multireplica-auditing" target="_blank" rel="noopener noreferrer">
+                    Certificate-less Multi-Replica Data Integrity Auditing Scheme
+                  </a>
+                </h3>
+                <a class="project-link-pill" href="https://github.com/abhicodewizard/certificateless-multireplica-auditing" target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+              <p class="project-desc">
+                Reviewed and compared cloud data integrity auditing techniques for Disaster Resilience Systems that store IoT-generated data. Proposed a certificate-less multi-replica auditing framework that removes certificate management overhead and the key escrow problem, combining certificate-less cryptography with blockchain to improve data security, scalability and audit transparency.
+              </p>
+              <p class="project-tags">CRYPTOGRAPHY · BLOCKCHAIN · IOT</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Education -->
+    <section class="sheet-section" id="education">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <div class="sticky-rail">
+            <span class="section-index">06</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="edu-row entry-first">
+            <div class="entry-meta">
+              <span class="mono-date">AUG 2021 — DEC 2025</span>
+              <span class="edu-score">GPA: 6.3</span>
+            </div>
+            <h3 class="entry-title">Meerut Institute of Engineering and Technology, U.P.</h3>
+            <p class="entry-sub">B.Tech (Information Technology)</p>
+          </div>
+          <div class="edu-row">
+            <div class="entry-meta">
+              <span class="mono-date">APR 2020 — MAR 2021</span>
+              <span class="edu-score">PERCENTAGE: 82%</span>
+            </div>
+            <h3 class="entry-title">Saraswati Public School, Meerut, U.P.</h3>
+            <p class="entry-sub">Senior Secondary Education</p>
+          </div>
+          <div class="edu-row">
+            <div class="entry-meta">
+              <span class="mono-date">APR 2018 — MAR 2019</span>
+              <span class="edu-score">PERCENTAGE: 71%</span>
+            </div>
+            <h3 class="entry-title">Saraswati Public School, Meerut, U.P.</h3>
+            <p class="entry-sub">Secondary Education</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Certifications -->
+    <section class="sheet-section" id="certifications">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <div class="sticky-rail">
+            <span class="section-index">07</span>
+            <h2 class="section-title">Certifications</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="cert-row entry-first">
+            <div class="project-header">
+              <div>
+                <h3 class="entry-title">
+                  <a href="https://gsp.ey.com/#/mycertificates" target="_blank" rel="noopener noreferrer">
+                    AI Skills Passport — EY and Microsoft
+                  </a>
+                </h3>
+                <p class="entry-sub">Completed the introductory course covering AI fundamentals, responsible AI, industry applications and career readiness.</p>
+              </div>
+              <a class="project-link-pill" href="https://gsp.ey.com/#/mycertificates" target="_blank" rel="noopener noreferrer">
+                Credential ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / Achievements -->
+    <section class="sheet-section" id="achievements">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <div class="sticky-rail">
+            <span class="section-index">08</span>
+            <h2 class="section-title">Achievements</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="metrics-grid">
+            <div class="metric-cell">
+              <span class="metric-value">300+</span>
+              <h3 class="metric-label">Client IT Support</h3>
+              <p class="metric-desc">Resolved over 300 IT issues across 6 months, enhancing client satisfaction by 20%.</p>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-value">30%</span>
+              <h3 class="metric-label">System Uptime Improvement</h3>
+              <p class="metric-desc">Collaborated with a team of 5 to improve system uptime by 30% through proactive maintenance.</p>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-value">150+</span>
+              <h3 class="metric-label">Software Update Implementation</h3>
+              <p class="metric-desc">Implemented software updates on 150+ systems, reducing downtime by 15% in 3 months.</p>
+            </div>
+            <div class="metric-cell metric-languages">
+              <span class="metric-value-sm">EN / HI</span>
+              <h3 class="metric-label">Languages</h3>
+              <p class="metric-desc">English: Fluent (Written &amp; Spoken)<br />Hindi: Fluent (Written &amp; Spoken)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="sheet-footer">
+    <div class="container footer-inner">
+      <p class="end-marker">END OF SHEET</p>
+      <div class="footer-links">
+        <a href="mailto:009abhi80@gmail.com">009abhi80@gmail.com</a>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <a href="tel:+919027747705">+91-9027747705</a>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/abhishek-kumar-ba8264331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/abhicodewizard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <a href="https://abhicodewizard.github.io/abhishek-portfolio/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Abhishek Kumar</span>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Right Actions -->
+  <div class="floating-dock" aria-label="Quick actions">
+    <button type="button" class="pill-share" id="openShareBtn">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="18" cy="5" r="3"></circle>
+        <circle cx="6" cy="12" r="3"></circle>
+        <circle cx="18" cy="19" r="3"></circle>
+        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+      </svg>
+      Share
+    </button>
+    <button type="button" class="pill-ask" id="openAskBtn">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2L14.4 8.6L21 11L14.4 13.4L12 20L9.6 13.4L3 11L9.6 8.6L12 2Z"></path>
+      </svg>
+      Ask Abhishek
+    </button>
+  </div>
+
+  <!-- Share Modal -->
+  <div class="modal-backdrop" id="shareModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+      <div class="modal-head">
+        <div>
+          <p class="modal-kicker">SHARE SHEET</p>
+          <h3 id="shareTitle">Share this portfolio</h3>
+        </div>
+        <button type="button" class="icon-close" id="closeShareBtn" aria-label="Close share dialog">×</button>
+      </div>
+      <div class="share-url-row">
+        <input type="text" id="shareUrlInput" readonly aria-label="Portfolio URL" />
+        <button type="button" class="btn-copy" id="copyUrlBtn">Copy link</button>
+      </div>
+      <div class="share-grid">
+        <a id="shareLinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a id="shareX" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a>
+        <a id="shareWhatsApp" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+        <a id="shareEmail">Email ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ask Abhishek AI Assistant Drawer -->
+  <aside class="chat-panel" id="chatPanel" aria-label="Abhishek's AI assistant" hidden>
+    <div class="chat-head">
+      <div>
+        <h3 class="chat-title">Abhishek's AI assistant</h3>
+        <p class="chat-status"><span class="status-dot"></span> Online · instant resume answers</p>
+      </div>
+      <button type="button" class="icon-close" id="closeChatBtn" aria-label="Close chat">×</button>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+      <div class="chat-msg bot">
+        Hi! I can answer questions about Abhishek's projects, SQL/Python/Power BI skills, Trackon Couriers internship, education, and direct GitHub links.
+      </div>
+      <div class="chat-prompts" id="chatPrompts">
+        <button type="button" class="prompt-pill" data-prompt="What's Abhishek's strongest skill?">What's Abhishek's strongest skill?</button>
+        <button type="button" class="prompt-pill" data-prompt="What kind of role are you looking for?">What kind of role are you looking for?</button>
+        <button type="button" class="prompt-pill" data-prompt="Describe your most impactful project">Describe your most impactful project</button>
+        <button type="button" class="prompt-pill" data-prompt="Share all project links">Share all project links</button>
+      </div>
+    </div>
+
+    <form class="chat-form" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Ask anything..." autocomplete="off" />
+      <button type="submit" class="btn-send" aria-label="Send message">Send</button>
+    </form>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
