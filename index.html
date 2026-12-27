@@ -1,517 +1,282 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhishek Kumar — Data Analyst Portfolio</title>
-  <meta name="description" content="Abhishek Kumar — IT graduate (B.Tech, 2025) specializing in SQL, Excel, Python, and Power BI. Analytics projects across loan risk, e-commerce, courier MIS, and retail." />
-  <meta property="og:title" content="Abhishek Kumar — Data Analyst Portfolio" />
-  <meta property="og:description" content="Data analyst in the making, turning messy courier, retail, lending and e-commerce data into clear decisions with SQL, Python and Power BI." />
-  <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Abhishek Kumar | Data Analyst and MIS portfolio</title>
+<meta name="description" content="Abhishek Kumar, IT graduate from Meerut. SQL, Excel, Python and Power BI projects for Data Analyst and MIS roles.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 28L9 14 20 4l8 8-10 11z' fill='%231b2560'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2e9;--dot:#e5dfd0;--tx:#16161a;--mu:#6c675d;--card:#fff;--i0:#1b2560;--i1:#2343c4;--i2:#ff5a36;--i3:#1f6f54;--ink:var(--i0)}
+:root.dark{--bg:#15161c;--dot:#25262e;--tx:#f1eee6;--mu:#aaa598;--card:#20222b;--i0:#aab6ff;--i1:#6f8cff;--i2:#ff7d61;--i3:#5cc7a0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+html,body{overflow-x:hidden}
+body{background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.5px) 0 0/26px 26px;color:var(--tx);font:400 17px/1.6 Satoshi,system-ui,sans-serif}
+a{color:inherit}
+body::after{will-change:transform;content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.18;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='200' height='200' filter='url(%23n)' opacity='.5'/></svg>")}
+.skip{position:fixed;top:-60px;left:10px;z-index:30;background:var(--card);padding:8px}.skip:focus{top:10px}
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top)) 5vw 10px}
+header.on{background:color-mix(in srgb,var(--bg) 85%,transparent)}
+header b{font:italic 400 24px 'Instrument Serif',serif}
+nav{display:flex;gap:22px;align-items:center}nav a{text-decoration:none;border-bottom:2px solid transparent}nav a:hover{border-color:var(--ink)}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:1.5px solid;border-radius:99px;padding:4px 14px}
+#menu{display:none}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--ink);z-index:25}
+section{max-width:980px;margin:auto;padding:80px 24px}
+#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;max-width:none}
+#hero>*:not(canvas,#bottle){position:relative}
+#doodle{position:absolute;inset:0;width:100%;height:100%}
+#word{width:min(880px,92vw);aspect-ratio:760/300;pointer-events:none}
+h1{font:400 clamp(28px,4.5vw,48px)/1.15 'Instrument Serif',serif}
+h2,h3,.hi{font-family:Caveat,cursive;color:var(--ink)}
+h2{font-size:clamp(36px,6vw,62px);line-height:1.15;margin-bottom:24px}
+h3{font-size:30px;line-height:1.2}
+.hi{font-size:36px;transform:rotate(-2deg)}
+.mu{color:var(--mu)}
+.btn{display:inline-block;background:var(--tx);color:var(--bg);border:1.5px solid var(--tx);border-radius:99px;padding:10px 22px;margin:14px 5px;text-decoration:none}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.ghost{background:none;color:var(--tx)}.ghost:hover{color:var(--bg)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pills span{border:1px solid var(--mu);border-radius:99px;padding:3px 14px}
+.step{display:flex;gap:26px;align-items:center;width:min(520px,100%);margin:70px 0}.step:nth-of-type(even){margin-left:auto}
+.num{font:400 80px/1 'Instrument Serif',serif;min-width:70px;text-align:center}
+.ico{width:110px;height:92px;flex:none}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px 28px}
+.card{background:var(--card);padding:10px 10px 18px;transform:rotate(-1.2deg);transition:transform .25s,opacity .3s,translate .3s;box-shadow:0 5px 18px #0002;text-decoration:none}
+.card:nth-child(even){transform:rotate(1.1deg)}.card:hover,.card:focus-visible{transform:translateY(-6px)}
+.shot{aspect-ratio:8/5;background:#1b2560;color:#f6f2e9;display:flex;flex-direction:column;justify-content:center;align-items:center;margin-bottom:8px;font:400 40px/1.1 'Instrument Serif',serif;text-align:center;padding:14px 10px}
+.shot small{font:14px Satoshi,sans-serif}
+.card p{font-size:14px;line-height:1.5}
+#contact{text-align:center}
+#copy{margin-left:8px;font-size:14px}
+footer{text-align:center;padding:40px 20px calc(90px + env(safe-area-inset-bottom));font-size:14px}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;background:var(--card);display:none}
+#ink{position:absolute;top:0;left:0;pointer-events:none;overflow:visible;z-index:5;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#pen{will-change:translate,rotate;overflow:visible;position:absolute;top:0;left:0;width:36px;height:240px;margin:-240px 0 0 -18px;transform-origin:18px 240px;pointer-events:none;z-index:10}
+#bottle{position:absolute;right:5vw;bottom:40px;width:70px;border:0;padding:0;font:18px Caveat,cursive}
+.ch,.hi span{display:inline-block;transition:opacity .25s,translate .45s cubic-bezier(.2,1.8,.4,1),rotate .45s cubic-bezier(.2,1.8,.4,1),scale .45s cubic-bezier(.2,1.8,.4,1),text-shadow .9s}
+.ch[style*="opacity: 0"],.hi span[style*="opacity: 0"]{translate:0 18px;rotate:-14deg;scale:1.5;text-shadow:0 0 14px var(--ink)}
+@media(max-width:700px){
+#menu{display:block}nav a{display:none}nav.open{flex-wrap:wrap;justify-content:flex-end}nav.open a{display:block;width:100%;text-align:right}
+header.open{background:var(--bg)}
+#pen{transform-origin:18px 240px;scale:.62}
+section{padding:60px 20px}.step{flex-wrap:wrap;gap:12px}
+#bottle{position:relative;right:auto;bottom:auto;margin-top:16px}}
+.me{float:right;width:240px;margin:0 0 24px 32px;background:#fff;padding:10px 10px 28px;transform:rotate(2deg);box-shadow:0 5px 18px #0002;position:relative;z-index:11}
+.me::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:#d8c9a0aa;transform:rotate(-4deg)}
+.me img{display:block;width:100%;height:auto}
+
+@media(max-width:700px){.me{float:none;margin:0 auto 28px}}
+@media print{body::after{display:none}header,#pen,#ink,#top,#bar,#bottle,#doodle{display:none}.ch{opacity:1!important}}
+</style>
 </head>
 <body>
-  <!-- Scroll Progress Hairline -->
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<a class="skip" href="#about">Skip to content</a>
+<div id="bar"></div>
+<header><a href="#hero" style="text-decoration:none"><b>Abhishek Kumar</b></a>
+<nav><a href="#about">About</a><a href="#process">Process</a><a href="#work">Work</a><a href="#contact">Contact</a><button id="theme" aria-label="Toggle dark mode">◐</button><button id="menu" aria-expanded="false">Menu</button></nav></header>
 
-  <!-- Hero / Sheet 01 -->
-  <header class="hero" id="top">
-    <div class="hero-terrain" aria-hidden="true">
-      <svg class="terrain-svg" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g stroke="#A4572A" stroke-opacity="0.18" stroke-width="1">
-          <path d="M880 -40 C940 80, 1020 120, 1140 90 C1260 60, 1340 120, 1480 40" />
-          <path d="M780 -40 C860 110, 960 190, 1120 155 C1260 125, 1340 200, 1480 120" />
-          <path d="M670 -30 C760 140, 880 250, 1060 225 C1210 205, 1320 280, 1480 210" />
-          <path d="M560 -20 C670 180, 800 320, 1010 300 C1190 280, 1310 370, 1480 310" />
-          <path d="M460 10 C590 220, 740 390, 960 390 C1160 390, 1290 460, 1480 420" />
-          <path d="M350 70 C500 260, 690 470, 930 480 C1150 490, 1280 560, 1480 530" />
-          <path d="M260 140 C430 330, 650 560, 910 580 C1140 600, 1270 670, 1480 650" />
-          <path d="M190 240 C380 420, 620 650, 900 690 C1140 725, 1280 780, 1480 770" />
-          <path d="M130 360 C340 520, 580 740, 880 790" />
-        </g>
-        <g stroke="#17150F" stroke-opacity="0.09" stroke-width="1">
-          <polygon points="870,95 925,75 975,112 958,158 892,162 860,126" />
-          <polygon points="1095,62 1152,44 1190,82 1168,125 1110,118" />
-          <polygon points="1268,24 1304,12 1326,42 1298,74 1262,56" />
-          <polygon points="735,165 785,152 812,188 776,220 728,200" />
-          <polygon points="1185,195 1245,172 1302,215 1286,278 1212,286 1168,244" />
-          <polygon points="1365,12 1388,6 1396,24 1378,34" />
-        </g>
-        <g stroke="#A4572A" stroke-opacity="0.26" stroke-width="1">
-          <path d="M1280 -10 L1328 118 L1460 154" />
-          <path d="M1318 -10 L1356 96 L1460 128" />
-          <path d="M1238 -10 L1292 142 L1460 198" />
-          <path d="M1196 420 L1278 398 L1382 430 L1460 392" />
-          <path d="M1222 456 L1300 434 L1392 464 L1460 426" />
-        </g>
-      </svg>
-      <div class="terrain-fade"></div>
-    </div>
+<main>
+<section id="hero">
+<canvas id="doodle" aria-hidden="true"></canvas>
+<p class="hi">hi, i'm abhishek</p>
+<canvas id="word" role="img" aria-label="portfolio, handwritten"></canvas>
+<h1>I turn messy data into clear answers.</h1>
+<p class="mu">Data analyst with SQL, Excel, Python and Power BI, based in Meerut.</p>
+<p><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Contact me</a></p>
+<p class="mu" style="font:20px Caveat,cursive">scroll down, the pen keeps writing ✎</p>
+<button id="bottle" aria-label="Change ink colour"><svg viewBox="0 0 60 56"><path d="M16 8h28v10q12 4 12 14v18q0 4-4 4H8q-4 0-4-4V32q0-10 12-14z" fill="var(--ink)" stroke="var(--tx)" stroke-width="2"/></svg>dip me</button>
+</section>
 
-    <!-- Coordinate Crosshair -->
-    <div class="crosshair-x" id="crosshairX" aria-hidden="true"></div>
-    <div class="crosshair-y" id="crosshairY" aria-hidden="true"></div>
-    <div class="coord-readout" id="coordReadout" aria-hidden="true">X 0010 &nbsp; Y 0010</div>
+<section id="about"><h2 data-w>Numbers, neatly explained.</h2>
+<figure class="me"><img src="assets/abhishek-photo.jpg" width="480" height="571" alt="Abhishek Kumar"></figure>
+<p>I'm a B.Tech (IT) graduate from Meerut Institute of Engineering and Technology (2025). I've built analytics projects on courier, retail, lending and e-commerce data, and interned in IT support at Trackon Couriers (Jun to Dec 2024). I'm looking for an entry-level Data Analyst or MIS Executive role.</p>
+<div class="pills"><span>SQL</span><span>Excel and Sheets</span><span>Python (Pandas)</span><span>Power BI and DAX</span><span>Tableau</span><span>Data cleaning</span><span>Git</span></div></section>
 
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="sheet-label">SHEET 01 &nbsp;/&nbsp; MEERUT, U.P.</p>
-        <h1 class="hero-name">Abhishek<br />Kumar</h1>
+<section id="process"><h2 data-w>Ask, clean, analyse, show.</h2></section>
 
-        <p class="hero-ticker" aria-live="polite">
-          <span class="ticker-arrow">&gt;</span>
-          <span id="tickerText">Data Analyst</span>
-          <span class="ticker-cursor" aria-hidden="true"></span>
-        </p>
+<section id="work"><h2 data-w>Things I've made.</h2><div id="grid"></div></section>
 
-        <p class="hero-bio">
-          Data analyst in the making, turning messy courier, retail, lending and
-          e-commerce data into clear decisions with SQL, Python and Power BI.
-        </p>
+<section id="contact"><h2 data-w>Let's find what your data is saying.</h2>
+<a class="btn" id="hire" href="https://wa.me/919027747705?text=Hi%20Abhishek" target="_blank" rel="noopener">Say hi to Abhishek</a>
+<p><a href="mailto:009abhi80@gmail.com">009abhi80@gmail.com</a><button id="copy">Copy</button></p>
+<p><a href="tel:+919027747705">+91 90277 47705</a></p>
+<p><a href="https://www.linkedin.com/in/abhishek-kumar-ba8264331/">LinkedIn</a> &nbsp; <a href="https://github.com/abhicodewizard">GitHub</a></p>
+<p class="mu">AI Skills Passport, EY and Microsoft</p></section>
+</main>
+<footer class="mu">© <span id="yr"></span> Abhishek Kumar. Scroll back up and the pen rewinds. Updated December 2026.</footer>
+<button id="top">↑ Top</button>
+<svg id="ink" aria-hidden="true"></svg>
+<svg id="pen" viewBox="0 0 44 300" aria-hidden="true"><g transform="rotate(32 22 300)"><rect x="8" y="20" width="28" height="200" rx="14" fill="#1b2560" stroke="#8a93c4"/><path d="M31 30v90" stroke="#d6ad52" stroke-width="5" stroke-linecap="round"/><path d="M8 205h28v12H8z" fill="#d6ad52"/><path d="M11 217h22l-3 38H14z" fill="#111840"/><path d="M14 255h16l-8 45z" fill="#c9ced6" stroke="#666"/><path d="M22 272v28" stroke="#444"/></g></svg>
 
-        <div class="hero-actions">
-          <button type="button" class="btn-outline" id="heroAskBtn">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-            </svg>
-            Ask my AI
-          </button>
-          <a class="hero-link" href="https://github.com/abhicodewizard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a class="hero-link" href="https://www.linkedin.com/in/abhishek-kumar-ba8264331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a class="hero-link" href="mailto:009abhi80@gmail.com">Email ↗</a>
-        </div>
-      </div>
+<script>window.CONTENT = {
+ "headline": "I turn messy data into clear answers.",
+ "subline": "Data analyst with SQL, Excel, Python and Power BI, based in Meerut.",
+ "about": "I'm a B.Tech (IT) graduate from Meerut Institute of Engineering and Technology (2025). I've built analytics projects on courier, retail, lending and e-commerce data, and interned in IT support at Trackon Couriers (Jun to Dec 2024). I'm looking for an entry-level Data Analyst or MIS Executive role.",
+ "skills": [
+  "SQL",
+  "Excel and Sheets",
+  "Python (Pandas)",
+  "Power BI and DAX",
+  "Tableau",
+  "Data cleaning",
+  "Git"
+ ],
+ "email": "009abhi80@gmail.com",
+ "phone": "+91 90277 47705",
+ "linkedin": "https://www.linkedin.com/in/abhishek-kumar-ba8264331/",
+ "photo": "assets/abhishek-photo.jpg",
+ "projects": [
+  {
+   "name": "Loan Portfolio and Credit Risk",
+   "figure": "19.9%",
+   "caption": "default rate under a 600 score, vs 2.2% above 800",
+   "description": "30,000 simulated applications. Pandas, SQL star schema, Excel, Power BI.",
+   "link": "https://github.com/abhicodewizard/loan-risk-analytics"
+  },
+  {
+   "name": "Olist E-Commerce Analytics",
+   "figure": "97%",
+   "caption": "of customers bought only once",
+   "description": "99,441 real Brazilian orders. Pandas, SQLite, 3-page Power BI dashboard.",
+   "link": "https://github.com/abhicodewizard/olist-ecommerce-analysis"
+  },
+  {
+   "name": "Courier Delivery MIS",
+   "figure": "75.8%",
+   "caption": "Express on-time, vs 85.6% for Economy",
+   "description": "8,080 simulated shipments. 23 SQL queries and an Excel MIS dashboard.",
+   "link": "https://github.com/abhicodewizard/courier-delivery-mis-project"
+  },
+  {
+   "name": "Retail Sales and Customers",
+   "figure": "45%",
+   "caption": "of revenue from 20% of customers",
+   "description": "5,060 simulated rows. Excel, Pandas, SQL and Power BI.",
+   "link": "https://github.com/abhicodewizard/retail-sales-customer-analytics"
+  },
+  {
+   "name": "Data Integrity Auditing",
+   "figure": "IoT",
+   "caption": "certificate-less, multi-replica",
+   "description": "A proposed auditing framework combining cryptography and blockchain.",
+   "link": "https://github.com/abhicodewizard/certificateless-multireplica-auditing"
+  },
+  {
+   "name": "JobPilot",
+   "figure": "0–100",
+   "caption": "job match score against your resume",
+   "description": "A Python desktop app that scores openings, drafts cover letters and tracks applications.",
+   "link": "https://github.com/abhicodewizard/jobpilot"
+  }
+ ]
+};
+</script>
+<script>
+const C=window.CONTENT,esc=t=>String(t||'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),web=u=>/^https?:\/\//i.test(u)?u:'#';
+const STEPS=[['Ask','Pin down the question and the KPI.','M20 18H50|M20 27H40|M8 10Q8 4 14 4H56Q62 4 62 10V34Q62 40 56 40H28L16 52 18 40H14Q8 40 8 34Z'],
+['Clean','Fix duplicates, dates and labels.','M10 50L14 36 46 4 58 16 26 48Z|M40 10L52 22|M34 57C44 50 54 60 66 52'],
+['Analyse','Query with SQL and Pandas, then cross-check.','M26 8A18 18 0 1 0 27 8|M40 40L60 58'],
+['Show','Build a dashboard people can act on.','M8 6V54H66|M20 54V38|M36 54V26|M52 54V12']];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],NS='http://www.w3.org/2000/svg',R=document.documentElement;
+const store=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};
+$('#yr').textContent=new Date().getFullYear();
+const ICONS=[[/loan|credit/i,'M6 18L24 7l18 11zM11 22v13M20 22v13M28 22v13M37 22v13M6 40h36'],
+[/olist|commerce/i,'M5 9h7l5 23h20l5-17H14M19 40h.1M35 40h.1'],
+[/courier|deliver/i,'M4 12h24v22H4zM28 20h9l7 8v6H28M13 39a4 4 0 1 0 .1 0M36 39a4 4 0 1 0 .1 0'],
+[/retail|sales/i,'M10 17h28l3 25H7zM17 22v-9a7 7 0 0 1 14 0v9'],
+[/integrity|audit/i,'M24 5l16 6v12c0 10-7 16-16 20C15 39 8 33 8 23V11zM16 24l6 6 11-12'],
+[/job/i,'M5 22L43 6 34 41 23 31zM23 31L43 6M23 31l-2 11 7-7']];
+const icon=w=>`<svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="#e8c377" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-bottom:6px"><path d="${(ICONS.find(i=>i[0].test(w.name+' '+w.link))||[0,'M8 6v36h34M16 34V24M26 34V14M36 34V20'])[1]}"/></svg>`;
+$('#grid').innerHTML=C.projects.map(w=>`<a class="card" target="_blank" rel="noopener" href="${esc(web(w.link))}"><div class="shot">${icon(w)}${esc(w.figure)}<small>${esc(w.caption)}</small></div><h3>${esc(w.name)}</h3><p class="mu">${esc(w.description)}</p></a>`).join('');
+$('h1').textContent=C.headline;$('h1+p').textContent=C.subline;$('#about p').textContent=C.about;$('.me img').src=C.photo;
+$('.pills').innerHTML=C.skills.map(k=>`<span>${esc(k)}</span>`).join('');
+$('#hire').href='https://wa.me/'+(C.phone||'+91 9027747705').replace(/\D/g,'')+'?text=Hi%20Abhishek';$('#hire').target='_blank';$('#hire').rel='noopener';const em=$('#contact a[href^="mailto"]:not(#hire)');em.href='mailto:'+C.email;em.textContent=C.email;
+const ph=$('a[href^="tel"]');ph.href='tel:'+C.phone.replace(/[^+\d]/g,'');ph.textContent=C.phone;ph.parentElement.hidden=!C.phone;
+$('a[href*="linkedin"]').href=web(C.linkedin);
+$('#process').insertAdjacentHTML('beforeend',STEPS.map(s=>`<div class="step"><div class="num">${STEPS.indexOf(s)+1}</div><div><h3>${s[0]}</h3><p class="mu">${s[1]}</p></div><svg class="ico" viewBox="0 0 70 60" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round">${s[2].split('|').map(d=>`<path d="${d}"/>`).join('')}</svg></div>`).join(''));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let ink=+store('ink')||0,pieces=[],virt=0,t0=null,done=still,pen={x:innerWidth+80,y:200},hover=null,dip=0;
+const setInk=()=>R.style.setProperty('--ink',`var(--i${ink})`);setInk();
+if(store('dark')==='1')R.classList.add('dark');
 
-      <figure class="hero-figure">
-        <div class="crop-frame">
-          <span class="crop-mark crop-tl" aria-hidden="true"></span>
-          <span class="crop-mark crop-tr" aria-hidden="true"></span>
-          <span class="crop-mark crop-bl" aria-hidden="true"></span>
-          <span class="crop-mark crop-br" aria-hidden="true"></span>
-          <img
-            src="assets/abhishek-photo.jpg"
-            alt="Portrait of Abhishek Kumar"
-            class="hero-portrait"
-            width="420"
-            height="525"
-          />
-        </div>
-      </figure>
-    </div>
-  </header>
+const P='14,212 40,190 62,140 72,116 69,170 64,232 59,284 66,236 71,176 76,146 96,122 122,119 137,142 131,176 107,197 80,192 98,202 130,200 160,178 180,126 160,121 148,150 154,189 178,203 202,189 208,152 196,124 181,122 195,131 222,124 240,106 246,126 263,117 268,146 266,200 284,196 302,166 316,96 322,44 316,108 313,170 319,198 340,202 358,182 376,128 394,62 392,38 378,42 371,84 369,152 366,222 360,282 374,270 381,236 386,206 404,199 426,182 446,124 426,122 414,150 419,189 442,203 465,189 470,152 459,124 445,122 459,131 486,124 506,96 526,56 528,36 515,36 505,66 502,126 502,182 510,200 530,200 548,180 560,148 566,120 564,162 566,196 584,203 604,186 622,124 602,121 590,150 595,189 618,203 641,189 646,152 635,124 621,122 636,130 668,124 700,112';
+const strokes=[P,'296,96 318,92 343,90','563,85 566,90 569,95','700,112 726,140 724,180 706,224 640,248 480,258 300,256 150,250 70,244'];
+let S=[],total=0;
+strokes.forEach((str,k)=>{const p=str.split(' ').map(a=>a.split(',').map(Number));let prev=p[0],dir=0;
+for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],d=p[i+2]||c,n=Math.ceil(Math.hypot(c[0]-b[0],c[1]-b[1]));
+for(let j=1;j<=n;j++){const t=j/n,q=[0,1].map(m=>.5*(2*b[m]+(c[m]-a[m])*t+(2*a[m]-5*b[m]+4*c[m]-d[m])*t*t+(3*b[m]-a[m]-3*c[m]+d[m])*t*t*t));
+const an=Math.atan2(q[1]-prev[1],q[0]-prev[0]),turn=Math.abs(Math.atan2(Math.sin(an-dir),Math.cos(an-dir)));
+total+=Math.hypot(q[0]-prev[0],q[1]-prev[1])*(1+Math.min(turn,.6)*9);S.push({a:prev,b:q,k,c:total});prev=q;dir=an}}});
+const wc=$('#word'),wx=wc.getContext('2d');
+function drawWord(upto){const d=Math.min(devicePixelRatio,2),w=wc.clientWidth;if(wc.width!==Math.round(w*d)){wc.width=w*d;wc.height=w*d*300/760}
+wx.setTransform(w*d/760,0,0,w*d/760,0,0);wx.clearRect(0,0,760,300);wx.fillStyle=wx.strokeStyle=getComputedStyle(R).getPropertyValue('--i'+ink);wx.lineWidth=1.6;wx.lineCap='round';
+let last;for(const s of S){if(s.c>upto)break;const h=(s.k===3?2.5:6.5)*.707,[a,b]=[s.a,s.b];wx.beginPath();wx.moveTo(a[0]+h,a[1]-h);wx.lineTo(b[0]+h,b[1]-h);wx.lineTo(b[0]-h,b[1]+h);wx.lineTo(a[0]-h,a[1]+h);wx.fill();wx.beginPath();wx.moveTo(...a);wx.lineTo(...b);wx.stroke();last=s}
+return last}
 
-  <main>
-    <!-- 02 / About -->
-    <section class="sheet-section" id="about">
-      <div class="container section-grid">
-        <div class="section-rail">
-          <div class="sticky-rail">
-            <span class="section-index">02</span>
-            <h2 class="section-title">About</h2>
-          </div>
-        </div>
-        <div class="section-body">
-          <p class="about-lead">
-            IT graduate (B.Tech, 2025) with hands-on experience in SQL, Excel, Python
-            and Power BI from four analytics projects on courier, retail, lending and
-            e-commerce data. IT support intern at Trackon Couriers. Seeking an
-            entry-level Data Analyst or MIS Executive position.
-          </p>
-          <div class="about-meta">
-            <span>Meerut, U.P., India</span>
-            <span class="dot-sep" aria-hidden="true">·</span>
-            <a href="mailto:009abhi80@gmail.com">009abhi80@gmail.com</a>
-            <span class="dot-sep" aria-hidden="true">·</span>
-            <a href="tel:+919027747705">+91-9027747705</a>
-            <span class="dot-sep" aria-hidden="true">·</span>
-            <a href="https://abhicodewizard.github.io/abhishek-portfolio/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
+const svg=$('#ink');
+function box(e){const r=e.getBoundingClientRect();return{x:r.left,y:r.top+scrollY,w:r.width,h:r.height,r:r.right,b:r.bottom+scrollY}}
+function path(d,show,ox=0,oy=0,z=1){const M=v=>({x:ox+v.x*z,y:oy+v.y*z});const p=document.createElementNS(NS,'path');p.setAttribute('d',d);svg.append(p);if(z!==1){p.setAttribute('transform',`translate(${ox} ${oy}) scale(${z})`);p.style.strokeWidth=2.6/z}const L=p.getTotalLength(),a=M(p.getPointAtLength(0)),b=M(p.getPointAtLength(L));
+p.style.strokeDasharray=`${L} ${L+5}`;p.style.strokeDashoffset=L;p.style.visibility='hidden';
+add(a.y,Math.max(30,L*z*.08+Math.max(0,b.y-a.y)*.6),q=>{if(q&&!p.dataset.c){p.style.stroke=`var(--i${ink})`;p.dataset.c=1}if(!q){delete p.dataset.c}p.style.visibility=q?'visible':'hidden';p.style.strokeDashoffset=L*(1-q);show&&show(q);return M(p.getPointAtLength(L*q))});show&&show(0);return b}
+function add(y,len,run){const s=Math.max(virt,y-60);const py=Math.max(y,pieces.length?pieces[pieces.length-1].y+Math.min(len,90)*.5:0);pieces.push({s,e:virt=s+len,y:py,run})}
+function write(h){if(!h.dataset.done){const t=h.textContent;h.setAttribute('aria-label',t);h.innerHTML=t.split(' ').map(w=>`<span style="display:inline-block" aria-hidden="true">${[...w].map(c=>`<span class="ch">${c}</span>`).join('')}</span>`).join(' ');h.dataset.done=1}
+const cs=[...h.querySelectorAll('.ch')],bs=cs.map(box),len=bs.reduce((a,b)=>a+b.w,0);
+add(bs[0].y,Math.max(120,len*.17),q=>{const n=q*cs.length;cs.forEach((c,i)=>{c.style.opacity=i<n?1:0;if(i<n&&!c.style.color)c.style.color=`var(--i${ink})`;if(i>=n)c.style.color=''});
+const i=Math.min(cs.length-1,n|0),b=bs[i];return{x:b.x+b.w*(n-i),y:b.y+b.h*.6+Math.sin(n*4)*4}});pieces[pieces.length-1].dur=cs.length*70;pieces[pieces.length-1].run(0);return bs[bs.length-1]}
+function build(){wordKey='';svg.innerHTML='';pieces=[];virt=0;if(still)return;svg.setAttribute('width',R.clientWidth);svg.setAttribute('height',document.body.scrollHeight);
+const c=box(wc),k=c.w/760;let at={x:c.x+70*k,y:c.y+244*k};
+const thread=(x,y)=>{const m=(at.y+y)/2,sw=Math.min(70,R.clientWidth*.12);at=path(`M${at.x} ${at.y}C${at.x+sw} ${at.y+(y-at.y)*.3} ${x-sw*2} ${m} ${x} ${y}`)};
+$$('main h2').forEach(h=>{const b=box(h);{const W=R.clientWidth,tx=Math.max(8,b.x-12),ty=b.y+30,side=at.x<W/2?Math.max(6,(W-980)/2-20):Math.min(W-6,(W+980)/2+20);
+at=path(`M${at.x} ${at.y}C${side} ${at.y} ${side} ${at.y+40} ${side} ${at.y+110}L${side} ${ty-130}C${side} ${ty-50} ${tx} ${ty-110} ${tx} ${ty}`)}const end=write(h);at={x:end.r,y:end.b-10};
+if(h.closest('#process'))$$('.step').forEach(s=>{const n=box(s.querySelector('.num')),cx=n.x+n.w/2,cy=n.y+n.h/2;thread(cx,cy-46);
+at=path(`M${cx} ${cy-46}C${cx+60} ${cy-44} ${cx+56} ${cy+48} ${cx} ${cy+46}C${cx-58} ${cy+44} ${cx-54} ${cy-50} ${cx+12} ${cy-48}`);
+write(s.querySelector('h3'));const ic=s.querySelector('.ico'),ib=box(ic),z=Math.min(ib.w/70,ib.h/60);ic.style.visibility='hidden';
+ic.querySelectorAll('path').forEach(q=>path(q.getAttribute('d'),null,ib.x+(ib.w-70*z)/2,ib.y+(ib.h-60*z)/2,z))});
+if(h.closest('#work'))$$('.card').forEach(e=>{const b=box(e);at=path(`M${b.r-30} ${b.y-8}l9 9 18-24`)});
+if(h.closest('#contact')){const b=box($('#hire')),x=b.x+b.w/2,y=b.y+b.h/2,rx=b.w/2+14,ry=b.h/2+10;thread(x-rx,y);
+path(`M${x-rx} ${y}C${x-rx} ${y-ry*1.4} ${x+rx} ${y-ry*1.4} ${x+rx} ${y}S${x-rx} ${y+ry*1.5} ${x-rx-4} ${y-5}`);
+const hx=Math.min(R.clientWidth-30,x+rx+25);at=path(`M${hx} ${y+10}c-30-18-12-38 0-22c12-16 30 4 0 22`)}})}
 
-    <!-- 03 / Experience -->
-    <section class="sheet-section" id="experience">
-      <div class="container section-grid">
-        <div class="section-rail">
-          <div class="sticky-rail">
-            <span class="section-index">03</span>
-            <h2 class="section-title">Experience</h2>
-          </div>
-        </div>
-        <div class="section-body">
-          <article class="entry-row entry-first">
-            <div class="entry-meta">
-              <span class="mono-date">JUN 2024 — DEC 2024</span>
-              <span class="mono-tag">INTERNSHIP</span>
-            </div>
-            <h3 class="entry-title">Intern <span class="at-symbol">@</span> Trackon Couriers</h3>
-            <p class="entry-sub">Technologies Used: Troubleshooting, Excel</p>
-            <ul class="editorial-list">
-              <li>Assisted clients with hardware and software issues.</li>
-              <li>Provided technical assistance on-site and online, including computer hardware configuration, program installation and troubleshooting.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
+const hi=$('.hi');if(!still){hi.setAttribute('aria-label',hi.textContent);hi.innerHTML=[...hi.textContent].map(c=>`<span aria-hidden="true" style="opacity:0;white-space:pre">${c}</span>`).join('')}
+const hs=[...hi.children];
+let lift=1,target=0;
+let prevT=0,wordKey='',shade=-1;function frame(now){const dms=Math.min(50,now-prevT),ease=1-Math.pow(.6,Math.min(50,now-prevT)/16.7);prevT=now;t0??=now;const c=box(wc),k=c.w/760;let goal,up=1;
+if(!done){const t=(now-t0)/1000;if(scrollY>20||t>7)done=true;
+else if(t<2.1){const n=Math.max(0,(t-.5)/1.5)*hs.length;hs.forEach((e,i)=>e.style.opacity=i<n?1:0);const b=box(hs[Math.min(hs.length-1,n|0)]);goal={x:b.x+b.w/2,y:b.y+b.h*.65+Math.sin(n*5)*6};up=t<.5?1:0}
+else{hs.forEach(e=>e.style.opacity=1);const n=total*Math.min(1,Math.max(0,t-2.1)/4.6),s=drawWord(n);if(s){goal={x:c.x+s.b[0]*k,y:c.y+s.b[1]*k};up=0}else goal={x:c.x+14*k,y:c.y+212*k}}}
+if(done){const key=wc.clientWidth+'|'+ink+R.className;if(key!==wordKey){wordKey=key;hs.forEach(e=>e.style.opacity=1);drawWord(total)}goal={x:c.x+70*k,y:c.y+244*k};
+const max=R.scrollHeight-innerHeight,line=scrollY+innerHeight*.62;let want=0;
+if(scrollY>=max-4)want=virt;else if(scrollY>2){for(let i=0;i<pieces.length;i++){const p=pieces[i],nx=pieces[i+1],y2=nx?nx.y:p.y+200;if(line<p.y)break;want=p.s+((nx?nx.s:p.e)-p.s)*Math.min(1,(line-p.y)/Math.max(1,y2-p.y))}}
+target+=Math.max(-160,Math.min(160,(want-target)*ease*.5));if(Math.abs(want-target)<1)target=want;
+let pen2=null;for(const p of pieces){let q=Math.min(1,Math.max(0,(target-p.s)/(p.e-p.s)));if(p.dur&&q>(p.q||0)&&p.y>scrollY+40)q=Math.min(q,(p.q||0)+dms/p.dur);if(q!==(p.q||0)){p.at=p.run(q);p.q=q}if(q){goal=p.at;up=q<1?0:1;if(p.dur&&q<1&&p.y>scrollY+40)pen2=p.at}}if(pen2){goal=pen2;up=0}
+if(hover&&scrollY<innerHeight*.4){goal=hover;up=hover.down?0:1}}
+if(dip>now){const b=box($('#bottle'));goal={x:b.x+b.w/2,y:b.y+8};up=0}
+if(goal&&!still){const dx=goal.x-pen.x;pen.x+=dx*ease;pen.y+=(goal.y-pen.y)*ease;lift+=(up-lift)*ease*.45;
+const e=$('#pen');e.style.translate=`${pen.x}px ${pen.y-lift*12}px`;e.style.rotate=`${Math.max(-9,Math.min(9,dx*.08))}deg`;}
+requestAnimationFrame(frame)}
 
-    <!-- 04 / Skills -->
-    <section class="sheet-section" id="skills">
-      <div class="container section-grid">
-        <div class="section-rail">
-          <div class="sticky-rail">
-            <span class="section-index">04</span>
-            <h2 class="section-title">Skills</h2>
-          </div>
-        </div>
-        <div class="section-body">
-          <div class="skill-row entry-first">
-            <h3 class="skill-cat">Analysis &amp; Querying</h3>
-            <p class="skill-items">
-              SQL <span class="slash">/</span> Excel &amp; Google Sheets <span class="slash">/</span> Python (Pandas, NumPy) <span class="slash">/</span> Data Cleaning &amp; EDA <span class="slash">/</span> Statistics &amp; A/B Testing
-            </p>
-          </div>
-          <div class="skill-row">
-            <h3 class="skill-cat">Modeling &amp; Visualization</h3>
-            <p class="skill-items">
-              Data Modeling &amp; ETL (Power Query) <span class="slash">/</span> Power BI &amp; Tableau <span class="slash">/</span> DAX
-            </p>
-          </div>
-          <div class="skill-row">
-            <h3 class="skill-cat">Business &amp; Collaboration</h3>
-            <p class="skill-items">
-              KPI &amp; Business Analysis <span class="slash">/</span> Data Storytelling &amp; Communication <span class="slash">/</span> Git &amp; GitHub
-            </p>
-          </div>
-          <div class="skill-row">
-            <h3 class="skill-cat">AI Productivity Tools</h3>
-            <p class="skill-items">
-              ChatGPT <span class="slash">/</span> Gemini <span class="slash">/</span> Claude <span class="slash">/</span> Microsoft Copilot <span class="slash">/</span> Perplexity <span class="slash">/</span> NotebookLM <span class="slash">/</span> GitHub Copilot
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+const dc=$('#doodle'),dx=dc.getContext('2d'),hero=$('#hero');let marks=[],down=false;
+function redraw(){dc.width=dc.clientWidth;dc.height=dc.clientHeight;marks.forEach(seg)}
+function seg([a,b,col]){dx.fillStyle=getComputedStyle(R).getPropertyValue('--i'+col);dx.beginPath();dx.moveTo(a.x+3,a.y-3);dx.lineTo(b.x+3,b.y-3);dx.lineTo(b.x-3,b.y+3);dx.lineTo(a.x-3,a.y+3);dx.fill()}
+hero.onpointerdown=e=>{if(e.pointerType!=='touch'&&!e.target.closest('a,button')){down=true;done=true;e.preventDefault()}};
+onpointerup=()=>down=false;
+hero.onpointermove=e=>{if(e.pointerType==='touch')return;const p={x:e.pageX,y:e.pageY,down};if(down&&hover){const m=[hover,p,ink];marks.push(m);seg(m)}hover=p};
+hero.onpointerleave=()=>{hover=null;down=false};
 
-    <!-- 05 / Projects -->
-    <section class="sheet-section" id="projects">
-      <div class="container section-grid">
-        <div class="section-rail">
-          <div class="sticky-rail">
-            <span class="section-index">05</span>
-            <h2 class="section-title">Projects</h2>
-          </div>
-        </div>
-        <div class="section-body">
-          <!-- Project 01 -->
-          <article class="project-row entry-first">
-            <div class="project-num">01</div>
-            <div class="project-content">
-              <div class="project-header">
-                <h3 class="project-title">
-                  <a href="https://github.com/abhicodewizard/loan-risk-analytics" target="_blank" rel="noopener noreferrer">
-                    Loan Portfolio &amp; Credit Risk Analytics
-                  </a>
-                </h3>
-                <a class="project-link-pill" href="https://github.com/abhicodewizard/loan-risk-analytics" target="_blank" rel="noopener noreferrer">
-                  GitHub ↗
-                </a>
-              </div>
-              <p class="project-desc">
-                Cleaned a simulated 30,000-application loan dataset in Pandas (mixed date formats, duplicate IDs, invalid credit scores), loaded it into a SQL star schema and wrote 22 risk queries covering JOINs, CTEs, window functions and vintage analysis. Built an Excel dashboard with live formulas and a Power BI data model; found default rates of 19.9% below a 600 credit score vs 2.2% above 800 while interest rates differ by only 4.2 points, and DSA-sourced loans at 8.1% NPA vs 5.5% for Branch.
-              </p>
-              <p class="project-tags">PYTHON (PANDAS) · SQL · EXCEL · POWER BI (DAX)</p>
-            </div>
-          </article>
-
-          <!-- Project 02 -->
-          <article class="project-row">
-            <div class="project-num">02</div>
-            <div class="project-content">
-              <div class="project-header">
-                <h3 class="project-title">
-                  <a href="https://github.com/abhicodewizard/olist-ecommerce-analysis" target="_blank" rel="noopener noreferrer">
-                    Olist E-Commerce &amp; Order Analytics
-                  </a>
-                </h3>
-                <a class="project-link-pill" href="https://github.com/abhicodewizard/olist-ecommerce-analysis" target="_blank" rel="noopener noreferrer">
-                  GitHub ↗
-                </a>
-              </div>
-              <p class="project-desc">
-                Analyzed 99,441 real Brazilian e-commerce orders across 9 linked tables using Pandas and SQLite; removed 261,831 duplicate geolocation rows and aggregated reviews and payments before joining so revenue was not double counted. Built a 3-page Power BI dashboard with DAX measures (revenue, AOV, late delivery %, repeat customers); found that 97% of customers bought only once and late orders averaged a 2.57 review score vs 4.29 for on-time orders.
-              </p>
-              <p class="project-tags">PYTHON (PANDAS) · SQL (SQLITE) · POWER BI (DAX)</p>
-            </div>
-          </article>
-
-          <!-- Project 03 -->
-          <article class="project-row">
-            <div class="project-num">03</div>
-            <div class="project-content">
-              <div class="project-header">
-                <h3 class="project-title">
-                  <a href="https://github.com/abhicodewizard/courier-delivery-mis-project" target="_blank" rel="noopener noreferrer">
-                    Courier Delivery Performance &amp; MIS Dashboard
-                  </a>
-                </h3>
-                <a class="project-link-pill" href="https://github.com/abhicodewizard/courier-delivery-mis-project" target="_blank" rel="noopener noreferrer">
-                  GitHub ↗
-                </a>
-              </div>
-              <p class="project-desc">
-                Cleaned and validated a simulated 8,080-row courier shipment dataset (duplicates, mixed date formats, inconsistent city and status labels) using Excel and Pandas; reconciled KPIs across Excel, Python and SQL. Designed a 3-table SQL database and wrote 23 queries (JOINs, CTEs, CASE WHEN, RANK/LAG/ROW_NUMBER) to measure SLA compliance, branch and lane performance, delay causes and returns. Built an Excel MIS dashboard; found Express on-time at 75.8% vs 85.6% for Economy, an Oct–Nov dip to about 75%, and COD return rates 2.5x prepaid.
-              </p>
-              <p class="project-tags">EXCEL · PYTHON (PANDAS) · SQL</p>
-            </div>
-          </article>
-
-          <!-- Project 04 -->
-          <article class="project-row">
-            <div class="project-num">04</div>
-            <div class="project-content">
-              <div class="project-header">
-                <h3 class="project-title">
-                  <a href="https://github.com/abhicodewizard/retail-sales-customer-analytics" target="_blank" rel="noopener noreferrer">
-                    Retail Sales &amp; Customer Analytics
-                  </a>
-                </h3>
-                <a class="project-link-pill" href="https://github.com/abhicodewizard/retail-sales-customer-analytics" target="_blank" rel="noopener noreferrer">
-                  GitHub ↗
-                </a>
-              </div>
-              <p class="project-desc">
-                Cleaned and validated a simulated 5,060-row retail dataset using Excel and Pandas; reconciled sales, profit and order totals across Excel, Python and SQL. Designed a 3-table SQL database and wrote 22 queries (JOINs, GROUP BY/HAVING, CASE WHEN, subqueries, CTEs); segmented 890 customers into High/Regular/Low Value by spend. Built a Power BI dashboard with DAX measures (AOV, profit margin, YoY growth); found that discounts above 10% turn orders loss-making and that 20% of customers generate 45% of revenue.
-              </p>
-              <p class="project-tags">EXCEL · PYTHON (PANDAS) · SQL · POWER BI</p>
-            </div>
-          </article>
-
-          <!-- Project 05 -->
-          <article class="project-row">
-            <div class="project-num">05</div>
-            <div class="project-content">
-              <div class="project-header">
-                <h3 class="project-title">
-                  <a href="https://github.com/abhicodewizard/certificateless-multireplica-auditing" target="_blank" rel="noopener noreferrer">
-                    Certificate-less Multi-Replica Data Integrity Auditing Scheme
-                  </a>
-                </h3>
-                <a class="project-link-pill" href="https://github.com/abhicodewizard/certificateless-multireplica-auditing" target="_blank" rel="noopener noreferrer">
-                  GitHub ↗
-                </a>
-              </div>
-              <p class="project-desc">
-                Reviewed and compared cloud data integrity auditing techniques for Disaster Resilience Systems that store IoT-generated data. Proposed a certificate-less multi-replica auditing framework that removes certificate management overhead and the key escrow problem, combining certificate-less cryptography with blockchain to improve data security, scalability and audit transparency.
-              </p>
-              <p class="project-tags">CRYPTOGRAPHY · BLOCKCHAIN · IOT</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 / Education -->
-    <section class="sheet-section" id="education">
-      <div class="container section-grid">
-        <div class="section-rail">
-          <div class="sticky-rail">
-            <span class="section-index">06</span>
-            <h2 class="section-title">Education</h2>
-          </div>
-        </div>
-        <div class="section-body">
-          <div class="edu-row entry-first">
-            <div class="entry-meta">
-              <span class="mono-date">AUG 2021 — DEC 2025</span>
-              <span class="edu-score">GPA: 6.3</span>
-            </div>
-            <h3 class="entry-title">Meerut Institute of Engineering and Technology, U.P.</h3>
-            <p class="entry-sub">B.Tech (Information Technology)</p>
-          </div>
-          <div class="edu-row">
-            <div class="entry-meta">
-              <span class="mono-date">APR 2020 — MAR 2021</span>
-              <span class="edu-score">PERCENTAGE: 82%</span>
-            </div>
-            <h3 class="entry-title">Saraswati Public School, Meerut, U.P.</h3>
-            <p class="entry-sub">Senior Secondary Education</p>
-          </div>
-          <div class="edu-row">
-            <div class="entry-meta">
-              <span class="mono-date">APR 2018 — MAR 2019</span>
-              <span class="edu-score">PERCENTAGE: 71%</span>
-            </div>
-            <h3 class="entry-title">Saraswati Public School, Meerut, U.P.</h3>
-            <p class="entry-sub">Secondary Education</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07 / Certifications -->
-    <section class="sheet-section" id="certifications">
-      <div class="container section-grid">
-        <div class="section-rail">
-          <div class="sticky-rail">
-            <span class="section-index">07</span>
-            <h2 class="section-title">Certifications</h2>
-          </div>
-        </div>
-        <div class="section-body">
-          <div class="cert-row entry-first">
-            <div class="project-header">
-              <div>
-                <h3 class="entry-title">
-                  <a href="https://gsp.ey.com/#/mycertificates" target="_blank" rel="noopener noreferrer">
-                    AI Skills Passport — EY and Microsoft
-                  </a>
-                </h3>
-                <p class="entry-sub">Completed the introductory course covering AI fundamentals, responsible AI, industry applications and career readiness.</p>
-              </div>
-              <a class="project-link-pill" href="https://gsp.ey.com/#/mycertificates" target="_blank" rel="noopener noreferrer">
-                Credential ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 08 / Achievements -->
-    <section class="sheet-section" id="achievements">
-      <div class="container section-grid">
-        <div class="section-rail">
-          <div class="sticky-rail">
-            <span class="section-index">08</span>
-            <h2 class="section-title">Achievements</h2>
-          </div>
-        </div>
-        <div class="section-body">
-          <div class="metrics-grid">
-            <div class="metric-cell">
-              <span class="metric-value">300+</span>
-              <h3 class="metric-label">Client IT Support</h3>
-              <p class="metric-desc">Resolved over 300 IT issues across 6 months, enhancing client satisfaction by 20%.</p>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-value">30%</span>
-              <h3 class="metric-label">System Uptime Improvement</h3>
-              <p class="metric-desc">Collaborated with a team of 5 to improve system uptime by 30% through proactive maintenance.</p>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-value">150+</span>
-              <h3 class="metric-label">Software Update Implementation</h3>
-              <p class="metric-desc">Implemented software updates on 150+ systems, reducing downtime by 15% in 3 months.</p>
-            </div>
-            <div class="metric-cell metric-languages">
-              <span class="metric-value-sm">EN / HI</span>
-              <h3 class="metric-label">Languages</h3>
-              <p class="metric-desc">English: Fluent (Written &amp; Spoken)<br />Hindi: Fluent (Written &amp; Spoken)</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="sheet-footer">
-    <div class="container footer-inner">
-      <p class="end-marker">END OF SHEET</p>
-      <div class="footer-links">
-        <a href="mailto:009abhi80@gmail.com">009abhi80@gmail.com</a>
-        <span class="dot-sep" aria-hidden="true">·</span>
-        <a href="tel:+919027747705">+91-9027747705</a>
-        <span class="dot-sep" aria-hidden="true">·</span>
-        <a href="https://www.linkedin.com/in/abhishek-kumar-ba8264331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        <span class="dot-sep" aria-hidden="true">·</span>
-        <a href="https://github.com/abhicodewizard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <span class="dot-sep" aria-hidden="true">·</span>
-        <a href="https://abhicodewizard.github.io/abhishek-portfolio/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 Abhishek Kumar</span>
-        <a href="#top" class="back-top">Back to top ↑</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Floating Bottom-Right Actions -->
-  <div class="floating-dock" aria-label="Quick actions">
-    <button type="button" class="pill-share" id="openShareBtn">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="18" cy="5" r="3"></circle>
-        <circle cx="6" cy="12" r="3"></circle>
-        <circle cx="18" cy="19" r="3"></circle>
-        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-      </svg>
-      Share
-    </button>
-    <button type="button" class="pill-ask" id="openAskBtn">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12 2L14.4 8.6L21 11L14.4 13.4L12 20L9.6 13.4L3 11L9.6 8.6L12 2Z"></path>
-      </svg>
-      Ask Abhishek
-    </button>
-  </div>
-
-  <!-- Share Modal -->
-  <div class="modal-backdrop" id="shareModal" hidden>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
-      <div class="modal-head">
-        <div>
-          <p class="modal-kicker">SHARE SHEET</p>
-          <h3 id="shareTitle">Share this portfolio</h3>
-        </div>
-        <button type="button" class="icon-close" id="closeShareBtn" aria-label="Close share dialog">×</button>
-      </div>
-      <div class="share-url-row">
-        <input type="text" id="shareUrlInput" readonly aria-label="Portfolio URL" />
-        <button type="button" class="btn-copy" id="copyUrlBtn">Copy link</button>
-      </div>
-      <div class="share-grid">
-        <a id="shareLinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        <a id="shareX" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a>
-        <a id="shareWhatsApp" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
-        <a id="shareEmail">Email ↗</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Ask Abhishek AI Assistant Drawer -->
-  <aside class="chat-panel" id="chatPanel" aria-label="Abhishek's AI assistant" hidden>
-    <div class="chat-head">
-      <div>
-        <h3 class="chat-title">Abhishek's AI assistant</h3>
-        <p class="chat-status"><span class="status-dot"></span> Online · instant resume answers</p>
-      </div>
-      <button type="button" class="icon-close" id="closeChatBtn" aria-label="Close chat">×</button>
-    </div>
-
-    <div class="chat-body" id="chatBody">
-      <div class="chat-msg bot">
-        Hi! I can answer questions about Abhishek's projects, SQL/Python/Power BI skills, Trackon Couriers internship, education, and direct GitHub links.
-      </div>
-      <div class="chat-prompts" id="chatPrompts">
-        <button type="button" class="prompt-pill" data-prompt="What's Abhishek's strongest skill?">What's Abhishek's strongest skill?</button>
-        <button type="button" class="prompt-pill" data-prompt="What kind of role are you looking for?">What kind of role are you looking for?</button>
-        <button type="button" class="prompt-pill" data-prompt="Describe your most impactful project">Describe your most impactful project</button>
-        <button type="button" class="prompt-pill" data-prompt="Share all project links">Share all project links</button>
-      </div>
-    </div>
-
-    <form class="chat-form" id="chatForm">
-      <input type="text" id="chatInput" placeholder="Ask anything..." autocomplete="off" />
-      <button type="submit" class="btn-send" aria-label="Send message">Send</button>
-    </form>
-  </aside>
-
-  <script src="script.js"></script>
+$('#bottle').onclick=()=>{dip=performance.now()+800;done=true;setTimeout(()=>{ink=(ink+1)%4;setInk();store('ink',ink)},500)};
+$('#theme').onclick=()=>{store('dark',R.classList.toggle('dark')?'1':'0');redraw()};
+const menu=$('#menu'),nav=$('nav'),head=$('header');
+const toggle=o=>{nav.classList.toggle('open',o);head.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>toggle(!nav.classList.contains('open'));$$('nav a').forEach(a=>a.onclick=()=>toggle(false));
+$('#copy').onclick=async e=>{let m='Copied ✓';try{await navigator.clipboard.writeText(C.email)}catch(_){m='Press and hold the email'}e.target.textContent=m;setTimeout(()=>e.target.textContent='Copy',2000)};
+$('#top').onclick=()=>scrollTo({top:0});
+const onScroll=()=>{head.classList.toggle('on',scrollY>30);$('#top').style.display=scrollY>600?'block':'none';$('#bar').style.width=100*scrollY/(R.scrollHeight-innerHeight)+'%'};
+addEventListener('scroll',onScroll,{passive:true});
+let timer,lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth===lastW)return;lastW=innerWidth;clearTimeout(timer);timer=setTimeout(()=>{build();redraw()},150)});
+document.fonts.ready.then(()=>{redraw();build();if(still){$('#pen').remove();drawWord(total);new MutationObserver(()=>drawWord(total)).observe(R,{attributes:true})}else requestAnimationFrame(frame)});
+</script>
 </body>
 </html>
